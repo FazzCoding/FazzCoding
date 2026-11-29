@@ -13,7 +13,7 @@
 🎮 Esports enthusiast — outside of tech, I enjoy **basketball, badminton, football, and podcasts**.
 
 **Tech Stack & Tools**<br>
-<kbd>Python</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>SQL</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Linux</kbd> <kbd>GNS3</kbd> <kbd>VS Code</kbd>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>SQL</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Linux</kbd> <kbd>GNS3</kbd> <kbd>VS Code</kbd> <kbd>HTML</kbd>
 
 <div align="center">
 
