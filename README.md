@@ -2,7 +2,7 @@
 
 # Hi, I'm Zamm 👋
 
-**Informatics Engineering Student @ ITS** • **Esports Enthusiast**
+**Informatics Engineering Student @ ITS**
 
 </div>
 
@@ -19,10 +19,8 @@
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
-| <img height="150" src="https://github-stats-extended.vercel.app/api?username=FazzCode&hide_title=true&show_icons=true&theme=transparent" alt="FazzCode's GitHub stats" /> | <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs?username=FazzCode&layout=compact&hide_title=true&langs_count=5&hide_values=true&theme=transparent" alt="Top Languages" /> |
+| <img height="150" src="https://github-stats-extended.vercel.app/api?username=FazzCoding&hide_title=true&show_icons=true&theme=transparent" alt="FazzCoding's GitHub stats" /> | <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs?username=FazzCoding&layout=compact&hide_title=true&langs_count=5&hide_values=true&theme=transparent" alt="Top Languages" /> |
 
 <br>
 
-*"True growth is found in one's own curiosity, not in comparing paths with others."*
-
-</div>
+*"True growth is found in one's own
