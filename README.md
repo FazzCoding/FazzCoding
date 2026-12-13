@@ -23,4 +23,6 @@
 
 <br>
 
-*"True growth is found in one's own
+*"True growth is found in one's own curiosity, not in comparing paths with others."*
+
+</div>
