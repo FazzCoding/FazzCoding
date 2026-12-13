@@ -19,7 +19,7 @@
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
-| <img height="150" src="https://github-stats-extended.vercel.app/api?username=Danmachii&hide_title=true&show_icons=true&theme=transparent" alt="Danmachii's GitHub stats" /> | <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs?username=Danmachii&layout=compact&hide_title=true&langs_count=5&hide_values=true&theme=transparent" alt="Top Languages" /> |
+| <img height="150" src="https://github-stats-extended.vercel.app/api?username=FazzCode&hide_title=true&show_icons=true&theme=transparent" alt="FazzCode's GitHub stats" /> | <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs?username=FazzCode&layout=compact&hide_title=true&langs_count=5&hide_values=true&theme=transparent" alt="Top Languages" /> |
 
 <br>
 
